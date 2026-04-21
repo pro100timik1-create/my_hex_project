@@ -1,1 +1,1 @@
-void myFunction() { int x = 0; }
+void myFunction() { int master_value = 99; }
