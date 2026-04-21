@@ -1,3 +1,1 @@
-Base content
-Update 2 in master
-Update 3 in master
+Основной контент проекта
