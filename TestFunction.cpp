@@ -1,1 +1,1 @@
-void test() { int value = 0; }
+void test() { int test_value = 10; }
