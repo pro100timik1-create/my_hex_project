@@ -1,1 +1,2 @@
 Update 1: Initial state
+Update 2: Project description
